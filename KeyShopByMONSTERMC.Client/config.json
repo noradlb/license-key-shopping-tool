@@ -1,0 +1,6 @@
+{
+  "publicGist": "your-username/PUBLIC_GIST_ID",
+  "publicKey": "PUT_PUBLIC_SIGNING_KEY_FROM_ADMIN_PANEL_HERE",
+  "paymentInfo": "Transfer the amount via Sham Cash to account: XXXXXXXX, then enter the transaction number in the next step.",
+  "paymentInfoAr": "حوّل المبلغ إلى شام كاش على الحساب: XXXXXXXX ثم أدخل رقم العملية في الخطوة التالية."
+}
